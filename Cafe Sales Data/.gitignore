@@ -1,0 +1,8 @@
+# Ignore virtual environments
+venv/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore the raw dirty data if it's too large, though ours is small enough to keep
+# dirty_cafe_sales.csv
